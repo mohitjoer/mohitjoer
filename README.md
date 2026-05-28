@@ -39,7 +39,6 @@ const mohitJoe = {
     building: "Production-ready AI agents, voice AI systems, and scalable web applications",
     communities: {
         freelanceBase: "4700+ members on Discord",
-        youtube: "CodeCraft with Jo",
         role: "Founder & Community Leader"
     },
     hackathons: [
