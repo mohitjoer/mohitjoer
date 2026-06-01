@@ -4,10 +4,10 @@
 <!--                    HEADER SECTION                      -->
 <!-- ═══════════════════════════════════════════════════════ -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6366f1,100:a855f7&height=200&section=header&text=Mohit%20Joe%20Raja&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Gen%20AI%20Engineer%20%7C%20Builder%20%7C%20Creator&descSize=16&descAlignY=55&descColor=c4b5fd" alt="Header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6366f1,100:a855f7&height=200&section=header&text=Mohit%20Joe%20Raja&fontSize=45&fontColor=ffffff&animation=fadeIn&autoplay=true" alt="Header" />
 
 <!-- Animated Typing -->
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&multiline=false&repeat=true&width=700&height=60&lines=%E2%9A%A1+Building+AI-Powered+Products+at+Vaiu;%F0%9F%8C%8D+Founder+of+FreeLanceBase+%284700%2B+Members%29;%F0%9F%8F%86+Hackathon+Runner-Up+%40+MLH+%26+JEFW;%F0%9F%8E%93+BCA+AI+%26+ML+%40+Jain+University" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&multiline=false&repeat=true&width=500&height=70&lines=Full-Stack+Engineer;AI+Agent+Developer;Community+Founder" alt="Typing SVG" /></a>
 
 <br/>
 
@@ -18,6 +18,8 @@
   <a href="https://github.com/mohitjoer?tab=followers"><img src="https://img.shields.io/github/followers/mohitjoer?label=Followers&style=flat-square&color=a855f7&labelColor=1a1b27" alt="followers" /></a>
   &nbsp;
   <a href="https://github.com/mohitjoer"><img src="https://img.shields.io/github/stars/mohitjoer?label=Stars&style=flat-square&color=f59e0b&labelColor=1a1b27" alt="stars" /></a>
+  &nbsp;
+  <a href="https://discord.gg/68ncjWAsaW"><img src="https://img.shields.io/badge/Community%20Founder-5865F2?style=flat-square&logo=discord&logoColor=white&labelColor=1a1b27" alt="Community Founder" /></a>
 </p>
 
 </div>
@@ -120,7 +122,7 @@ const mohitJoe = {
 ## 📊 GitHub Analytics
 
 <p>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=mohitjoer&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=a855f7&icon_color=6366f1&text_color=C9D1D9&ring_color=a855f7" alt="GitHub Stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=mohitjoer&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=a855f7&icon_color=6366f1&text_color=C9D1D9" alt="Mohit's GitHub stats" />
   <img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=mohitjoer&theme=tokyonight&hide_border=true&background=0D1117&ring=a855f7&fire=f59e0b&currStreakLabel=a855f7&sideLabels=6366f1" alt="GitHub Streak" />
 </p>
 
@@ -128,7 +130,7 @@ const mohitJoe = {
 
 <br/><br/>
 
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=mohitjoer&bg_color=0d1117&color=a855f7&line=6366f1&point=f59e0b&area=true&area_color=6366f1&hide_border=true" alt="Contribution Graph" />
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=mohitjoer&bg_color=0d1117&color=a855f7&line=6366f1&point=f59e0b&area=true&area_color=6366f1&hide_border=true" alt="Activity Graph" />
 
 </div>
 
