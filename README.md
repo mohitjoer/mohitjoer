@@ -7,7 +7,7 @@ const mohitJoe = {
     title: "Full-Stack & Applied AI Engineer",
     location: "Bengaluru, IN",
     education: "BCA in AI & ML @ Jain University (2025–2028)",
-    workingAt: "VaiU AI",
+    workedAt: "Vaiu AI - JAN 2026-OCT 2026",
     building: "Production-ready AI agents, voice AI systems, and scalable web applications",
     communities: {
         freelanceBase: "5000+ members on Discord",
