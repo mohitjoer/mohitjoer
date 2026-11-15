@@ -10,7 +10,7 @@ const mohitJoe = {
     workedAt: "Vaiu AI - JAN 2026-OCT 2026",
     building: "Production-ready AI agents, voice AI systems, and scalable web applications",
     communities: {
-        freelanceBase: "5000+ members on Discord",
+        freelanceBase: "6000+ members on Discord",
         role: "Founder & Community Leader"
     },
     hackathons: [
